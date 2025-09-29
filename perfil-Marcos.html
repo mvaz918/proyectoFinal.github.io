@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Landing Page - Marcos</title>
+  <meta content="Landing page de Marcos para estudiar Medios Interactivos." name="description">
+  <meta content="Marcos , Medios Interactivos, Landing Page" name="keywords">
+
+  <!-- Preconnects -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+  <!-- Preloads -->
+  <link rel="preload" as="image" href="/images/marcos.webp" type="image/webp">
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="preload" as="style" href="css/style2.css">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:wght@100..900&display=swap">
+
+  <!-- Estilos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:wght@100..900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+  </noscript>
+
+  <!-- Favicon -->
+  <link href="images/favicon.png" rel="icon">
+  <link href="images/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Analytics (Considera agregar consentimiento) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0QCXH3W1FP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0QCXH3W1FP');
+  </script>
+
+   
+  <!-- Control de caché -->
+  <meta http-equiv="cache-control" content="no-store">
+  <meta http-equiv="pragma" content="no-cache">
+  <meta http-equiv="expires" content="0">
+
+  <!-- Evitar problemas con BFCACHE -->
+  <script>
+    window.addEventListener('pageshow', function(event) {
+      if (event.persisted) {
+        history.replaceState(null, null, location.href);
+      }
+    });
+    window.addEventListener('pagehide', function() {
+      history.replaceState(null, null, location.href);
+    });
+  </script>
+  
+</head>
+
+<body>
+  
+<header role="banner">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation" aria-label="Menú principal">
+    <div class="container">
+      <!-- Logo / Marca -->
+      <a class="navbar-brand" href="index.html">Diseño Interactivo</a>
+
+      <!-- Toggle para mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+        aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links -->
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="#beneficios">Beneficios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#plan-estudios">Plan de Estudios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#proyectos">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#testimonios">Testimonios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#faq">FAQ</a>
+          </li>
+          <!-- CTA destacado -->
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-inscribete" href="#inscribete">Inscríbete</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+  <main id="main-content">
+  <!-- Hero en dos columnas -->
+  <section class="hero-2col text-white" aria-label="Encabezado principal">
+    <div class="container d-grid align-items-center hero-grid">
+      <!-- Columna de texto -->
+      <div class="hero-content">
+        <h1>Estudia Diseño de Medios Interactivos</h1>
+        <p>
+          Transforma tu creatividad y la tecnología en experiencias digitales únicas.
+        </p>
+        <a href="#beneficios" class="btn btn-acento">Conoce la Carrera</a>
+      </div>
+
+      <!-- Columna de imagen -->
+      <div class="hero-image">
+        <img src="images/marcos.png" alt="Imagen hero">
+      </div>
+    </div>
+  </section>
+</main>
+
+
+    <section class="seccion-blanca text-center py-4">
+      <p>Fórmate como un profesional en videojuegos, apps, instalaciones interactivas, portales web y más.</p>
+    </section>
+
+    <section class="container seccion-negra text-white text-center py-4" aria-label="Detalles del programa">
+      <div class="row justify-content-center">
+        <div class="col-md-4 mb-3">
+          <i class="fas fa-book fa-2x" aria-hidden="true"></i>
+          <h2>Título</h2>
+          <p>Licenciatura en Diseño de Medios Interactivos</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <i class="fas fa-clock fa-2x" aria-hidden="true"></i>
+          <h2>Duración</h2>
+          <p>8 semestres</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <i class="fas fa-building fa-2x" aria-hidden="true"></i>
+          <h2>Modalidad</h2>
+          <p>Presencial</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container seccion-blanca py-5">
+       <div class="container">
+      <h2 class="text-center">¿Qué programas y habilidades aprenderé?</h2>
+      <p><center>Aprende diseño y programación en la intersección del arte, la tecnología y la creatividad. Explora interfaces digitales, web, videojuegos, apps y narrativas interactivas con herramientas como <strong>Figma</strong> y <strong>Unity</strong>.</center></p>
+      <div class="text-center mt-3">
+        <a href="malla.pdf" class="btn btn-warning text-dark fw-bold" download>Ver Malla</a>
+      </div>
+      </div>
+    </section>
+
+    <section class="seccion-negra text-white text-center py-5">
+      <h2>Becas académicas</h2>
+      <p>Inscríbete en la USFQ y aplica a una Beca Académica para impulsar tu carrera profesional.</p>
+      <a href="becas.html" class="btn btn-warning text-dark fw-bold">Solicitar Beca</a>
+    </section>
+
+    <div class="container my-4 seccion-blanca">
+      <h2 class="text-center">Preguntas Frecuentes</h2>
+      <div class="accordion" id="faqAccordion" role="region" aria-label="Preguntas Frecuentes">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+              ¿Qué formación tienen los profesores?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Todos nuestros profesores poseen títulos de cuarto nivel obtenidos en universidades de renombre internacional...
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              ¿Dónde podré trabajar?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              En estudios de videojuegos, agencias digitales y startups tecnológicas.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              ¿Qué recursos ofrecen?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Contamos con laboratorios equipados con tecnología de última generación...
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<section class="container seccion-negra text-white text-center py-5" aria-label="Proyectos estudiantiles">
+  <h2>Lo que logran nuestros estudiantes</h2>
+  <p class="subtitulo-proyectos">
+    Explora algunos de sus proyectos más creativos: videojuegos, apps, prototipos y experiencias interactivas. Cada proyecto refleja el talento, la creatividad y el aprendizaje aplicado en la carrera de Medios Interactivos.
+  </p>
+
+  <div id="carouselProyectos" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row justify-content-center">
+
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card card-proyecto h-100 text-dark">
+              <img src="images/proyecto1.webp" class="card-img-top" alt="Videojuego creado por estudiante">
+              <div class="card-body">
+                <p class="card-text">"En mi primer año logré desarrollar este videojuego, fue una experiencia increíble."</p>
+                <p class="card-nombre"><strong>Juan Pérez</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card card-proyecto h-100 text-dark">
+              <img src="images/proyecto2.webp" class="card-img-top" alt="Aplicación creada por estudiante">
+              <div class="card-body">
+                <p class="card-text">"Construimos experiencias de realidad aumentada que nos enseñaron a trabajar en equipo."</p>
+                <p class="card-nombre"><strong>María López</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card card-proyecto h-100 text-dark">
+              <img src="images/proyecto3.webp" class="card-img-top" alt="Experiencia VR creada por estudiante">
+              <div class="card-body">
+                <p class="card-text">"Construimos experiencias de realidad aumentada que nos enseñaron a trabajar en equipo."</p>
+                <p class="card-nombre"><strong>Carlos Ramírez</strong></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="row justify-content-center">
+
+          <!-- Card 4 -->
+          <div class="col-md-4">
+            <div class="card card-proyecto h-100 text-dark">
+              <img src="images/proyecto4.png" class="card-img-top" alt="Prototipo UX creado por estudiante">
+              <div class="card-body">
+                <p class="card-text">"Diseñé prototipos interactivos que mejoraron mis habilidades en UX."</p>
+                <p class="card-nombre"><strong>Ana Gómez</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-4">
+            <div class="card card-proyecto h-100 text-dark">
+              <img src="images/proyecto5.png" class="card-img-top" alt="Animación 3D creada por estudiante">
+              <div class="card-body">
+                <p class="card-text">"Realizamos animaciones 3D con Blender y aprendimos a colaborar en equipo."</p>
+                <p class="card-nombre"><strong>Diego Torres</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-md-4">
+            <div class="card card-proyecto h-100 text-dark">
+              <img src="images/proyecto6.png" class="card-img-top" alt="Proyecto colaborativo de estudiantes">
+              <div class="card-body">
+                <p class="card-text">"Colaboramos en proyectos de innovación tecnológica, fue muy enriquecedor."</p>
+                <p class="card-nombre"><strong>Laura Fernández</strong></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controles -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselProyectos" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselProyectos" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+
+    <section class="container seccion-blanca2 my-4">
+      <h2 class="text-center">¡Contáctanos!</h2>
+      <div class="engage-hub-form-embed" id="eh_form_6055924505772032" data-id="6055924505772032"></div>
+    </section>
+
+    <section class="seccion-negra text-white text-center py-4">
+      <p>Envíanos tus datos para recibir el PDF con las 5 mejores carreras si te gustan los videojuegos y cómo trabajar en ellas.</p>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3" role="contentinfo">
+    <small>&copy; 2025 Proyecto Medios Interactivos - USFQ</small>
+  </footer>
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+  <script>
+    window.addEventListener('pageshow', () => console.log('La página ha sido cargada'));
+    window.addEventListener('pagehide', () => console.log('La página está siendo oculta'));
+
+    window.addEventListener('load', () => {
+      const iframe = document.querySelector('#eh_form_ifrm_6055924505772032');
+      if (iframe) {
+        iframe.setAttribute('title', 'Formulario de contacto para Diseño Interactivo');
+      }
+    });
+  </script>
+
+  <script type="text/javascript">
+    var EhAPI = EhAPI || {}; 
+    EhAPI.after_load = function() {
+      EhAPI.set_account('u0s5qm19sjcrfduvpe5c5q44qh', 'gmailsfpu');
+      EhAPI.execute('rules');
+    };
+    (function(d, s, f) {
+      var sc = document.createElement(s);
+      sc.type = 'text/javascript';
+      sc.async = true;
+      // Asegura HTTPS incluso si EngageHub genera HTTP
+      sc.src = f.replace(/^http:/, 'https:');
+      var m = document.getElementsByTagName(s)[0];
+      m.parentNode.insertBefore(sc, m);
+    })(document, 'script', 'https://d2p078bqz5urf7.cloudfront.net/jsapi/ehform.js?v=' + new Date().getHours());
+  </script>
+
+  
+</body>
+</html>

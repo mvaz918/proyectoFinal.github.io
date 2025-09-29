@@ -1,0 +1,472 @@
+/* Variables de colores */
+:root {
+  --color-fondo: #ffffff;
+  --color-texto: #1a1a1a;
+  --color-acento: #FF6B6B;
+  --color-boton: var(--color-acento);
+  --color-boton-hover: #ff5252;
+  --color-seccion-oscura: #1a1a1a;
+  --color-seccion-clara: #f9f9f9;
+  --font-principal: 'Manrope', sans-serif;
+}
+
+/* Reset y tipografía */
+body, h1, h2, h3, p, a {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-principal);
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+/* Botones */
+.btn-acento {
+  background-color: var(--color-boton);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-acento:hover {
+  background-color: var(--color-boton-hover);
+  transform: translateY(-2px);
+}
+
+/* Hero */
+.hero {
+  background-color: var(--color-acento);
+  color: white;
+  padding: clamp(3rem, 10vw, 6rem) 1rem;
+  text-align: center;
+}
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+.hero p {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  margin-bottom: 1.5rem;
+}
+
+/* Secciones */
+.seccion-acento {
+  background-color: var(--color-acento);
+  color: white;
+  padding: 3rem 1rem;
+}
+.seccion-blanca {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  padding: 3rem 1rem;
+}
+.seccion-blanca2 {
+  background-color: var(--color-seccion-clara);
+  padding: 3rem 1rem;
+}
+.text-center { text-align: center; }
+
+/* Detalles principales (iconos + texto) */
+.row.text-center i {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.row.text-center h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.row.text-center p {
+  font-size: 1rem;
+}
+
+/* FAQ - acordeón */
+.accordion-button {
+  font-weight: 600;
+  color: var(--color-texto);
+}
+.accordion-button:not(.collapsed) {
+  color: var(--color-acento);
+  background-color: #fef0f0;
+}
+.accordion-body {
+  font-size: 0.95rem;
+}
+
+/* Carousel testimonios */
+.carousel-item blockquote {
+  font-size: 1rem;
+  font-style: italic;
+  margin: 0 auto;
+  max-width: 600px;
+}
+.carousel-item footer {
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  background-color: var(--color-seccion-oscura);
+  color: white;
+  padding: 2rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .row.text-center > .col-md-4 {
+    margin-bottom: 2rem;
+  }
+  .hero h1 {
+    font-size: clamp(1.5rem, 8vw, 3rem);
+  }
+  .hero p {
+    font-size: clamp(0.9rem, 4vw, 1.1rem);
+  }
+}
+
+/* Hero con imagen de fondo */
+.hero {
+    background-image: url('../images/sofia.webp'); /* tu imagen */
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+    position: relative;
+    color: white;
+    text-align: center;
+    padding: clamp(3rem, 10vw, 6rem) 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Overlay detrás del contenido */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.25); /* oscurece suavemente el fondo */
+    z-index: 0; /* queda detrás del contenido */
+}
+
+/* Contenido encima del overlay */
+.hero h1,
+.hero p,
+.hero a.btn {
+    position: relative;
+    z-index: 1; /* siempre arriba del overlay */
+    margin: 0.5rem 0;
+}
+
+/* Botón destacado */
+.hero a.btn-acento {
+    background-color: var(--color-boton);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* sombra para destacar */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero a.btn-acento:hover {
+    background-color: #ff5252;
+    transform: translateY(-2px);
+}
+
+
+.testimonial-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem 1.5rem;
+    background: #fffafa;                   /* fondo blanco sólido */
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    color: #1a1a1a;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.testimonial-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid #FF6B6B;
+}
+
+/* Testimonio */
+.testimonial-card blockquote {
+    font-size: 1rem;
+    font-style: italic;
+    margin: 0 0 1.5rem 0;
+}
+
+/* Nombre y rol del estudiante integrado */
+.testimonial-card footer {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #101010;
+    background: transparent;
+    margin-top: auto;          /* empuja al footer a la parte inferior */
+}
+
+/* Botón CTA final con sombra */
+.btn-cta {
+  background-color: #ffffff;       /* fondo blanco */
+  color: #ff4d4d;                 /* rojo de los fondos */
+  font-weight: bold;               /* texto en negrita */
+  padding: 0.6rem 1.8rem;          /* tamaño cómodo */
+  border-radius: 50px;             /* forma ovalada */
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* sombra sutil */
+}
+
+.btn-cta:hover {
+  background-color: #ff4d4d;       /* mismo rojo que botón "Conocer" del hero */
+  color: #ffffff;                  /* texto blanco al pasar el cursor */
+  transform: scale(1.05);          /* efecto sutil de zoom */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); /* sombra más marcada al hover */
+}
+
+/* Botón exclusivo para sección "¿Qué aprenderás?" */
+.btn-malla {
+    background-color: var(--color-boton);  /* mismo color que el hero */
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border-radius: 50px;               /* forma ovalada */
+    font-family: inherit;               /* hereda tipografía del hero */
+    font-weight: bold;                  /* opcional, si el hero es bold */
+    font-size: 1.1rem;                  /* opcional, tamaño igual al hero */
+}
+
+.btn-malla:hover {
+    background-color: #ff5252;          /* mismo rojo hover del hero */
+    transform: translateY(-2px);        /* mismo efecto hover */
+    color: #ffffff;
+}
+
+:root {
+  --color-fondo: #ffffff;
+  --color-texto: #1a1a1a;
+  --color-acento: #FF6B6B;
+  --color-boton: var(--color-acento);
+}
+
+.faq-section h2 {
+  color: var(--color-acento);
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.faq-section .faq-subtitle {
+  color: #555;
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.faq-section .accordion-button {
+  background-color: var(--color-fondo);
+  color: var(--color-texto); /* Ahora las preguntas en negro */
+  font-weight: 700; /* Negrita */
+  transition: all 0.3s ease;
+}
+
+.faq-section .accordion-button:hover {
+  background-color: rgba(255, 107, 107, 0.1); /* Rosa suave al pasar el mouse */
+}
+
+.faq-section .accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(255, 107, 107, 0.25);
+}
+
+.faq-section .accordion-body {
+  color: var(--color-texto);
+  font-size: 1rem;
+}
+
+.faq-section .accordion-button i {
+  color: var(--color-acento); /* íconos en rosa */
+  font-size: 1.2rem;
+}
+
+.faq-style-section h2 {
+  color: var(--color-acento); /* Igual que el título de Preguntas Frecuentes */
+  font-weight: 700;
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 0.5rem;
+}
+
+.faq-style-section p {
+  color: #555; /* Igual que los subtítulos de FAQ */
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+
+.custom-navbar {
+  background-color: var(--color-fondo); /* Blanco */
+  padding: 1rem 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.custom-navbar .navbar-brand {
+  color: var(--color-texto);
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+.custom-navbar .navbar-brand:hover {
+  color: var(--color-acento);
+}
+
+.custom-navbar .btn-outline-dark {
+  color: var(--color-texto);
+  border-color: #ccc;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .btn-outline-dark:hover {
+  color: var(--color-fondo);
+  background-color: var(--color-acento);
+  border-color: var(--color-acento);
+}
+
+/* Hero */
+.hero {
+    background-image: url('../images/sofia.webp'); /* tu imagen */
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+    position: relative;
+    color: white;
+    text-align: center;
+
+    /* --- lo importante --- */
+    min-height: 100vh;            /* ocupa toda la altura de la pantalla */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;      /* centra verticalmente */
+    align-items: center;          /* centra horizontalmente */
+    overflow: hidden;
+    padding: 0 1rem;              /* quita el padding grande y lo hace responsive */
+}
+
+/* Overlay detrás del contenido */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.25);
+    z-index: 0;
+}
+
+/* Contenido encima del overlay */
+.hero h1,
+.hero p,
+.hero a.btn {
+    position: relative;
+    z-index: 1;
+    margin: 0.5rem 0;
+}
+
+/* Títulos grandes responsivos */
+.hero h1 {
+    font-size: clamp(2rem, 6vw, 4rem);
+    font-weight: 700;
+}
+.hero p {
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    margin-bottom: 1.5rem;
+}
+
+.custom-navbar {
+  background-color: var(--color-fondo); /* Blanco */
+  padding: 0.75rem 1.5rem;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Logo */
+.custom-navbar .navbar-brand {
+  color: var(--color-texto);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+.custom-navbar .navbar-brand:hover {
+  color: var(--color-acento);
+}
+
+/* Links */
+.custom-navbar .nav-link {
+  color: var(--color-texto);
+  font-weight: 500;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease;
+}
+.custom-navbar .nav-link:hover {
+  color: var(--color-acento);
+}
+
+/* Botón CTA */
+.btn-acento {
+  background-color: var(--color-acento);
+  color: #fff;
+  border-radius: 50px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+  transition: all 0.3s ease;
+}
+.btn-acento:hover {
+  background-color: var(--color-boton-hover);
+  transform: translateY(-2px);
+  color: #fff;
+}
